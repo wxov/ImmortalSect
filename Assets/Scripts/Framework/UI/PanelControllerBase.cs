@@ -20,6 +20,9 @@ namespace ImmortalSect.Framework.UI
 
 		protected abstract string PrefabPath { get; }
 
+		/// <summary>宿主用的内部键（PrefabPath 保持 protected，仅 Framework 内部经此读取作字典键）。</summary>
+		internal string Path => PrefabPath;
+
 		/// <summary>常驻面板：注册时预加载；非常驻面板首次打开时懒加载。</summary>
 		protected virtual bool Resident => false;
 

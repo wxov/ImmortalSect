@@ -33,7 +33,7 @@ namespace ImmortalSect.Game.Systems
                 int e = realmPool.GetEntity(i);
                 ref var realm = ref realmPool.GetRaw(i);
 
-                realm.Cultivation += GameConfig.CultivationPerDay;
+                realm.Cultivation += _config.CultivationPerDay;
                 if (realm.Cultivation >= 100f)
                 {
                     if (_rng.NextDouble() < BreakthroughBase(realm.RealmId))

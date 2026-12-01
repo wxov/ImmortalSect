@@ -1,14 +1,11 @@
 namespace ImmortalSect.Game
 {
     /// <summary>
-    /// M0 占位配置：核心闭环使用的常量。
-    /// M1 起改为由 ConfigManager 从 Data/Config/*.json（Excel 导出）加载，实现数据驱动。
+    /// 结构键与引擎胶水常量（资源 / 建筑 / 职业 / 配方 / 语言 / 地图结构）。
+    /// 玩法数值一律走 Data/Config（Excel 导出）；缺配置时的回退默认在 GameConfigData.cs。
     /// </summary>
     public static class GameConfig
     {
-        public const int InitialLingShi = 200;
-        public const int RecruitWaveCount = 3;
-
         public const string ResourceLingZhi = "lingZhi";
         public const string ResourceLingShi = "lingShi";
         public const string ResourceLingShou = "lingShou"; // 灵兽
@@ -35,20 +32,5 @@ namespace ImmortalSect.Game
 
         public const float ProductionStep = 1f; // 每 tick 推进量
         public const int LingZhiYield = 1;      // 每次产出灵植数
-
-        public const int QuestTargetLingZhi = 10;
-        public const int QuestRewardLingShi = 30;
-
-        public const float CultivationPerDay = 20f; // 每日修炼进度
-        public const int InitialLifespanDays = 360; // 初始寿元（1 年）
-        public const int EventIntervalDays = 5;     // 随机事件触发间隔（天）
-        public const int BuildingReputationReward = 5; // 建造完成声望
-        public const int QuestReputationReward = 10;   // 任务完成声望
-        public const int PowerPerRealm = 10;  // 每境界战力
-        public const int PowerPerLayer = 2;   // 每层战力
-        public const int PowerPerHeroRealm = 20; // 主角每境界战力（高于弟子）
-        public const int PowerPerBeastLevel = 10; // 灵兽每级战力
-        public const int PowerPerArray = 50;  // 护山大阵每级战力
-        public const float BeastGrowthPerDay = 10f; // 灵兽每日成长
     }
 }

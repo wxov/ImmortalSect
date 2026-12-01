@@ -128,7 +128,7 @@ namespace ImmortalSect.Game.Systems
                     _world.GetPool<Capacity>().Get(e).Max = bInfo.CapacityPerLevel * level;
 
                 ref var sect = ref _world.GetPool<SectState>().Get(_sectEntity);
-                sect.Reputation += GameConfig.BuildingReputationReward;
+                sect.Reputation += _config.BuildingReputationReward;
                 EventBus.Publish(new BuildingBuiltEvent(e, key));
             }
         }

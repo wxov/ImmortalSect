@@ -32,7 +32,7 @@ namespace ImmortalSect.Game.Systems
         public void Run()
         {
             _tick++;
-            int interval = Math.Max(1, (int)(GameConfig.EventIntervalDays * IntervalScale));
+            int interval = Math.Max(1, (int)(_config.EventIntervalDays * IntervalScale));
             if (_tick % interval != 0)
                 return;
             Roll();

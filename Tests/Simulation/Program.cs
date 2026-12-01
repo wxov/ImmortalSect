@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using ImmortalSect.Core.Config;
 using ImmortalSect.Game;
 using ImmortalSect.Game.Components;
 using ImmortalSect.Game.Config;
@@ -60,14 +61,14 @@ namespace ImmortalSect.Simulation
 
             // 4) 推进时间直到任务完成
             int ticks = 0;
-            while (game.LingZhi < GameConfig.QuestTargetLingZhi && ticks < 1000)
+            while (game.LingZhi < game.Config.QuestTargetLingZhi && ticks < 1000)
             {
                 game.Tick(1f);
                 ticks++;
             }
             Console.WriteLine($"[生产] 推进 {ticks} 天，灵植 = {game.LingZhi}，灵石 = {game.LingShi}");
 
-            bool ok = game.LingZhi >= GameConfig.QuestTargetLingZhi;
+            bool ok = game.LingZhi >= game.Config.QuestTargetLingZhi;
             Console.WriteLine(ok
                 ? "[PASS] 开荒→建造→招收→分派→生产→任务 全流程跑通"
                 : "[FAIL] 未达成目标");

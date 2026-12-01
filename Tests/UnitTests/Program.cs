@@ -196,7 +196,7 @@ namespace ImmortalSect.UnitTests
             True(game.Build(GameConfig.BuildingDaDian), "建造大殿失败");
             for (int i = 0; i < 3; i++) game.Tick(1f);
             Eq(1, game.GetBuildingLevel(GameConfig.BuildingDaDian));
-            Eq(GameConfig.InitialLingShi, game.LingShi);
+            Eq(game.Config.InitialLingShi, game.LingShi);
 
             // 建灵田（生产前置，成本 20）
             True(game.Build(GameConfig.BuildingLingTian), "建造灵田失败");
@@ -212,14 +212,14 @@ namespace ImmortalSect.UnitTests
                 game.StartProduction(d, GameConfig.RecipeLingZhi);
             }
             int ticks = 0;
-            while (game.LingZhi < GameConfig.QuestTargetLingZhi && ticks < 1000)
+            while (game.LingZhi < game.Config.QuestTargetLingZhi && ticks < 1000)
             {
                 game.Tick(1f);
                 ticks++;
             }
-            True(game.LingZhi >= GameConfig.QuestTargetLingZhi, "未达到生产目标");
+            True(game.LingZhi >= game.Config.QuestTargetLingZhi, "未达到生产目标");
             // 主线「收获灵植」奖励 +30（随机事件可能额外加灵石，故用 >= 判断）
-            True(game.LingShi >= GameConfig.InitialLingShi - 20 + GameConfig.QuestRewardLingShi, "任务奖励应到账");
+            True(game.LingShi >= game.Config.InitialLingShi - 20 + game.Config.QuestRewardLingShi, "任务奖励应到账");
         }
 
         private static void TestJson()
@@ -384,9 +384,9 @@ namespace ImmortalSect.UnitTests
             var daDian = game.Config.Buildings[GameConfig.BuildingDaDian];
             var shanMen = game.Config.Buildings[GameConfig.BuildingShanMen];
 
-            Eq(GameConfig.InitialLingShi, game.LingShi);
+            Eq(game.Config.InitialLingShi, game.LingShi);
             True(game.Build(GameConfig.BuildingDaDian), "建造大殿失败");
-            Eq(GameConfig.InitialLingShi - daDian.CostLingShi, game.LingShi);
+            Eq(game.Config.InitialLingShi - daDian.CostLingShi, game.LingShi);
 
             for (int i = 0; i < daDian.BuildTime; i++) game.Tick(1f);
             Eq(1, game.GetBuildingLevel(GameConfig.BuildingDaDian));
@@ -397,7 +397,7 @@ namespace ImmortalSect.UnitTests
 
             True(game.CanRecruit, "建成后应可招收");
             True(game.RecruitWave(), "招收应成功");
-            Eq(GameConfig.RecruitWaveCount + 2, game.DiscipleCount);
+            Eq(game.Config.RecruitWaveCount + 2, game.DiscipleCount);
         }
 
         private static void TestSaveMigration()
@@ -583,7 +583,7 @@ namespace ImmortalSect.UnitTests
             Eq(5, game.GuideStep);
 
             // 5. 完成任务（收获 10 灵植）→ 6
-            while (game.LingZhi < GameConfig.QuestTargetLingZhi)
+            while (game.LingZhi < game.Config.QuestTargetLingZhi)
                 game.Tick(1f);
             Eq(6, game.GuideStep);
         }

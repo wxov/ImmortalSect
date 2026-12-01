@@ -68,12 +68,12 @@ namespace ImmortalSect.Game
             _profPool = World.GetPool<AssignedProfession>();
             _prodPool = World.GetPool<ProductionProgress>();
 
-            _discipleSystem = new DiscipleSystem(World);
+            _discipleSystem = new DiscipleSystem(World, Config);
             _buildingSystem = new BuildingSystem(World, SectEntity, Config, HexMap);
             _guideSystem = new GuideSystem();
             _workOrderSystem = new WorkOrderSystem(World);
             _eventSystem = new EventSystem(World, SectEntity, Config);
-            _beastSystem = new BeastSystem(World);
+            _beastSystem = new BeastSystem(World, Config);
             Systems = new EcsSystems(World)
                 .Add(_discipleSystem)
                 .Add(_buildingSystem)
@@ -163,7 +163,7 @@ namespace ImmortalSect.Game
             World.GetPool<HeroTag>().Add(e);
             World.GetPool<AttributeSet>().Add(e) = new AttributeSet { LingLi = 80, LingGen = 80, HunLi = 60, GenGu = 70, WuXing = 60, TiPo = 70, JiYuan = 50 };
             World.GetPool<Realm>().Add(e) = new Realm { RealmId = 1, Layer = 1, Cultivation = 0f };
-            World.GetPool<Lifespan>().Add(e) = new Lifespan { Days = GameConfig.InitialLifespanDays, Max = GameConfig.InitialLifespanDays };
+            World.GetPool<Lifespan>().Add(e) = new Lifespan { Days = Config.InitialLifespanDays, Max = Config.InitialLifespanDays };
         }
 
         /// <summary>创建主角并按新游戏选项分配属性（资质区间 + 种子随机）与出身。</summary>
@@ -191,7 +191,7 @@ namespace ImmortalSect.Game
                 GenGu = Next(), WuXing = Next(), TiPo = Next(), JiYuan = Next(),
             };
             World.GetPool<Realm>().Add(e) = new Realm { RealmId = 1, Layer = 1, Cultivation = 0f };
-            World.GetPool<Lifespan>().Add(e) = new Lifespan { Days = GameConfig.InitialLifespanDays, Max = GameConfig.InitialLifespanDays };
+            World.GetPool<Lifespan>().Add(e) = new Lifespan { Days = Config.InitialLifespanDays, Max = Config.InitialLifespanDays };
         }
 
         public int HeroCount => World.GetPool<HeroTag>().Count;
@@ -264,13 +264,13 @@ namespace ImmortalSect.Game
                 {
                     int e = realmPool.GetEntity(i);
                     var realm = realmPool.Get(e);
-                    int perRealm = heroPool.Has(e) ? GameConfig.PowerPerHeroRealm : GameConfig.PowerPerRealm;
-                    power += realm.RealmId * perRealm + realm.Layer * GameConfig.PowerPerLayer;
+                    int perRealm = heroPool.Has(e) ? Config.PowerPerHeroRealm : Config.PowerPerRealm;
+                    power += realm.RealmId * perRealm + realm.Layer * Config.PowerPerLayer;
                 }
                 var beastPool = World.GetPool<BeastLevel>();
                 for (int i = 0; i < beastPool.Count; i++)
-                    power += beastPool.GetRaw(i).Level * GameConfig.PowerPerBeastLevel;
-                power += GetBuildingLevel(GameConfig.BuildingHuShanDaZhen) * GameConfig.PowerPerArray;
+                    power += beastPool.GetRaw(i).Level * Config.PowerPerBeastLevel;
+                power += GetBuildingLevel(GameConfig.BuildingHuShanDaZhen) * Config.PowerPerArray;
                 return power;
             }
         }

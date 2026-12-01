@@ -104,7 +104,7 @@ namespace ImmortalSect.Game.Systems
                 prog.Done = true;
                 ref var sect = ref _world.GetPool<SectState>().Get(_sectEntity);
                 sect.Add(GameConfig.ResourceLingShi, obj.RewardLingShi);
-                sect.Reputation += GameConfig.QuestReputationReward;
+                sect.Reputation += _config.QuestReputationReward;
                 EventBus.Publish(new QuestCompletedEvent(q, obj.RewardLingShi));
 
                 if (q == _currentMainQuest)

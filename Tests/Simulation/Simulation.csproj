@@ -7,7 +7,9 @@
     <RootNamespace>ImmortalSect.Simulation</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="../../Packages/com.leopotam.ecslite/src/**/*.cs" />
     <Compile Include="../../Assets/Scripts/Core/**/*.cs" />
     <Compile Include="../../Assets/Scripts/Game/**/*.cs" />
+    <Compile Include="../../Assets/Gen/**/*.cs" />
   </ItemGroup>
 </Project>

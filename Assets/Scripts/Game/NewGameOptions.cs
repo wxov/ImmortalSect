@@ -112,7 +112,7 @@ namespace ImmortalSect.Game
         {
             if (difficulty == DifficultyHard) return 150;
             if (difficulty == DifficultyHell) return 100;
-            return GameConfig.InitialLingShi;
+            return 200;
         }
 
         /// <summary>随机一个种子（8 位正数）。</summary>

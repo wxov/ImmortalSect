@@ -110,8 +110,21 @@ namespace ImmortalSect.Game.Config
     /// </summary>
     public sealed class GameConfigData
     {
-        public int InitialLingShi = GameConfig.InitialLingShi;
-        public int RecruitWaveCount = GameConfig.RecruitWaveCount;
+        public int InitialLingShi = 200;
+        public int RecruitWaveCount = 3;
+        public int InitialLifespanDays = 360;
+        public float CultivationPerDay = 20f;
+        public int EventIntervalDays = 5;
+        public int BuildingReputationReward = 5;
+        public int QuestReputationReward = 10;
+        public int QuestTargetLingZhi = 10;
+        public int QuestRewardLingShi = 30;
+        public int PowerPerRealm = 10;
+        public int PowerPerLayer = 2;
+        public int PowerPerHeroRealm = 20;
+        public int PowerPerBeastLevel = 10;
+        public int PowerPerArray = 50;
+        public float BeastGrowthPerDay = 10f;
         public string ResourceLingZhi = GameConfig.ResourceLingZhi;
         public string ProfessionPlant = GameConfig.ProfessionPlant;
         public Dictionary<string, BuildingInfo> Buildings = new Dictionary<string, BuildingInfo>();
@@ -148,7 +161,7 @@ namespace ImmortalSect.Game.Config
             d.WorldNodes["market"] = new WorldNodeInfo { Key = "market", Type = "market", Tier = 0, Links = new List<string> { "city" }, RequireRealm = 0, RequireReputation = 0 };
             d.Events.Add(new EventInfo { Key = "qiyu_jieyuan", Name = "天降机缘", Type = "encounter", Weight = 1, Effects = { ["lingShi"] = 50 } });
             d.Quests.Add(new QuestInfo { Key = "main_01", Type = "main", ObjectiveType = 2, TargetId = GameConfig.BuildingDaDian, TargetCount = 1, RewardLingShi = 100, Desc = "修复大殿" });
-            d.Quests.Add(new QuestInfo { Key = "main_02", Type = "main", ObjectiveType = 0, TargetId = GameConfig.ResourceLingZhi, TargetCount = GameConfig.QuestTargetLingZhi, RewardLingShi = GameConfig.QuestRewardLingShi, Desc = "收获灵植" });
+            d.Quests.Add(new QuestInfo { Key = "main_02", Type = "main", ObjectiveType = 0, TargetId = GameConfig.ResourceLingZhi, TargetCount = d.QuestTargetLingZhi, RewardLingShi = d.QuestRewardLingShi, Desc = "收获灵植" });
             return d;
         }
 
@@ -164,7 +177,21 @@ namespace ImmortalSect.Game.Config
 
             if (tables.TryGetValue("Global", out var global))
             {
+                d.InitialLingShi = GetGlobalInt(global, "initialLingShi", d.InitialLingShi);
                 d.RecruitWaveCount = GetGlobalInt(global, "recruitWaveCount", d.RecruitWaveCount);
+                d.InitialLifespanDays = GetGlobalInt(global, "initialLifespanDays", d.InitialLifespanDays);
+                d.CultivationPerDay = GetGlobalFloat(global, "cultivationPerDay", d.CultivationPerDay);
+                d.EventIntervalDays = GetGlobalInt(global, "eventIntervalDays", d.EventIntervalDays);
+                d.BuildingReputationReward = GetGlobalInt(global, "buildingReputationReward", d.BuildingReputationReward);
+                d.QuestReputationReward = GetGlobalInt(global, "questReputationReward", d.QuestReputationReward);
+                d.QuestTargetLingZhi = GetGlobalInt(global, "questTargetLingZhi", d.QuestTargetLingZhi);
+                d.QuestRewardLingShi = GetGlobalInt(global, "questRewardLingShi", d.QuestRewardLingShi);
+                d.PowerPerRealm = GetGlobalInt(global, "powerPerRealm", d.PowerPerRealm);
+                d.PowerPerLayer = GetGlobalInt(global, "powerPerLayer", d.PowerPerLayer);
+                d.PowerPerHeroRealm = GetGlobalInt(global, "powerPerHeroRealm", d.PowerPerHeroRealm);
+                d.PowerPerBeastLevel = GetGlobalInt(global, "powerPerBeastLevel", d.PowerPerBeastLevel);
+                d.PowerPerArray = GetGlobalInt(global, "powerPerArray", d.PowerPerArray);
+                d.BeastGrowthPerDay = GetGlobalFloat(global, "beastGrowthPerDay", d.BeastGrowthPerDay);
                 d.Combat.CounteredBonus = GetGlobalFloat(global, "counteredBonus", 0.7f);
             }
 

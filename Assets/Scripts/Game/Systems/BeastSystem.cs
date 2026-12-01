@@ -1,5 +1,6 @@
 using ImmortalSect.Core.Ecs;
 using ImmortalSect.Game.Components;
+using ImmortalSect.Game.Config;
 
 namespace ImmortalSect.Game.Systems
 {
@@ -7,8 +8,9 @@ namespace ImmortalSect.Game.Systems
     public sealed class BeastSystem : IEcsRunSystem
     {
         private readonly EcsWorld _world;
+        private readonly GameConfigData _config;
 
-        public BeastSystem(EcsWorld world) { _world = world; }
+        public BeastSystem(EcsWorld world, GameConfigData config) { _world = world; _config = config; }
 
         public int TameBeast()
         {
@@ -28,7 +30,7 @@ namespace ImmortalSect.Game.Systems
             {
                 int e = growthPool.GetEntity(i);
                 ref var g = ref growthPool.GetRaw(i);
-                g.Progress += GameConfig.BeastGrowthPerDay;
+                g.Progress += _config.BeastGrowthPerDay;
                 if (g.Progress < 100f)
                     continue;
 

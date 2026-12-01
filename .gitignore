@@ -1,0 +1,64 @@
+# ---- Unity 通用 ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ss]teamVR/
+
+# 构建产物（本地出包 / 热更包 / Addressables 内容构建）
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]undles/
+/[Pp]ackages/[Mm]anifest*.json.bak
+/ServerData/
+
+# Unity 生成的 IDE 工程（根目录；Tests 下的 .csproj 是源码，勿忽略）
+/*.csproj
+/*.sln
+/*.slnx
+.vsconfig
+/*.unityproj
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+/*.vsp
+/*.vspx
+
+# 单测 .NET 工程生成物（源码 .csproj 保留，bin/obj 忽略）
+/Tests/**/bin/
+/Tests/**/obj/
+
+# IDE / 系统
+.vs/
+.idea/
+.vscode/
+.DS_Store
+*.tmp
+~$*
+sysinfo.txt
+
+# 本地/工具快照
+.merkle-snapshot.json
+.claude/settings.local.json
+
+# 压缩包 / 包体
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.zip
+*.7z
+*.rar
+
+# 崩溃报告
+crashlytics-build.properties

@@ -1,0 +1,2044 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Prefabs_Art
+  m_EditorClassIdentifier: 
+  m_GroupName: Prefabs_Art
+  m_GUID: 9b91194483723974088cf38d0d5ccd0d
+  m_SerializeEntries:
+  - m_GUID: 00d0f1cc012cfd845ae27ea39577e21b
+    m_Address: Art/Buildings/building_blacksmith_green/building_blacksmith_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 00f6f0ff023651b4e9eaaac79f6ce14b
+    m_Address: Art/Buildings/building_tower_base_red/building_tower_base_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 018b8ae50791fd44b8b40bb65becd630
+    m_Address: Art/Buildings/wall_straight/wall_straight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02153913f1099f54e8a50650eeb6c1e2
+    m_Address: Art/Buildings/building_tower_A_yellow/building_tower_A_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 021f90e890a4a5b47814438a34914cb0
+    m_Address: Art/Buildings/huShanDaZhen/huShanDaZhen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02741995ca29ce1469ef9a9988e206d6
+    m_Address: Art/Props/flag_yellow/flag_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 027da930ca272264e8afcefea6bca882
+    m_Address: Art/Props/bucket_water/bucket_water
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0281bcd04d6773a4f92f071a27e1b607
+    m_Address: Art/Buildings/lingTian/lingTian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03c11f197b3b7c94b8c6476150a912c0
+    m_Address: Art/Buildings/building_castle_green/building_castle_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03f67e385393d204f9a6655b58fa1929
+    m_Address: Art/Terrain/mountain_B_grass/mountain_B_grass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04086a07e2ce7b3479e978178293288f
+    m_Address: Art/Buildings/wall_corner_A_outside/wall_corner_A_outside
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0470d0cd5b2ce7141a561cb0d67047bd
+    m_Address: Art/Buildings/lingQuan/lingQuan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05d2a7fda32d751469036189c891f333
+    m_Address: Art/Props/crate_A_big/crate_A_big
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 07598b42d0966704da9a6bf5781db14d
+    m_Address: Art/Characters/Barbarian/Barbarian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 079b0b48a25d87e48bb2dfa8ae2393f4
+    m_Address: Art/Terrain/hex_road_K/hex_road_K
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 07c278b355f698642854bb06de249722
+    m_Address: Art/Buildings/building_home_B_blue/building_home_B_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 088db85433d3de7469cf863e8d07eccf
+    m_Address: Art/Buildings/building_home_A_red/building_home_A_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 099146142a3ce6e4589a15f5ed25f909
+    m_Address: Art/Terrain/hex_coast_C_waterless/hex_coast_C_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a2a16b8fb4930143bf47cc57babfa7e
+    m_Address: Art/Buildings/building_church_blue/building_church_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b7e87fa82136f64fa80cbe831eedda5
+    m_Address: Art/Terrain/hex_river_G/hex_river_G
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0bdcf50f6444970439e97e5bb0c57cb5
+    m_Address: Art/Buildings/building_blacksmith_red/building_blacksmith_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d3fbba3e80087544b9821309e43cae3
+    m_Address: Art/Buildings/building_blacksmith_blue/building_blacksmith_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0eaf15a50d68e944f91346c3de2e634e
+    m_Address: Art/Characters/Ninja_Female/Ninja_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f100e536736662439c5627b8afda958
+    m_Address: Art/Props/crossbow_1handed/crossbow_1handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fa3f2b17ff858c40ac2ce43b13ee71c
+    m_Address: Art/Characters/BlueSoldier_Male/BlueSoldier_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10249c750e8f1f345ad5bd362ef6a0b1
+    m_Address: Art/Props/target/target
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11747812ccb88d345b7ae4bcb23786e7
+    m_Address: Art/Characters/Zombie_Female/Zombie_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1182ab5fab6a7534ba39ba690e6c99cb
+    m_Address: Art/Props/wheelbarrow/wheelbarrow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12458a6e465670f49af7b447d7ce9dcc
+    m_Address: Art/Buildings/building_home_B_red/building_home_B_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 129d700a336519440b8c18225cee5f52
+    m_Address: Art/Characters/Cow/Cow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12d463bbc0d14d54a939f0853644c03a
+    m_Address: Art/Buildings/projectile_catapult/projectile_catapult
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17948b5e832203d4f8f5f03e5fd96ee3
+    m_Address: Art/Characters/Doctor_Male_Young/Doctor_Male_Young
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17db720de0917b84fb5b1cec27be0b32
+    m_Address: Art/Buildings/building_home_A_blue/building_home_A_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17dfcb32766c6f64aaa3f6471d96bf80
+    m_Address: Art/Buildings/wall_corner_B_inside/wall_corner_B_inside
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1808750c144e9114498d4f1748f7ed3c
+    m_Address: Art/Terrain/trees_B_large/trees_B_large
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a34e3e5145f4074bbab1166ffd29b3e
+    m_Address: Art/Terrain/hex_road_L/hex_road_L
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1abe24836185862479179b0a32c1fa5e
+    m_Address: Art/Characters/Worker_Female/Worker_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1af46e326519f3d4ca15eb5de2dcc33e
+    m_Address: Art/Props/tent/tent
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b0ca039c9773014fb175122526b4407
+    m_Address: Art/Terrain/hex_coast_D_waterless/hex_coast_D_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b1c1479de461fc4faaba4375a77e0a2
+    m_Address: Art/Props/flag_green/flag_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1cbca04d65092e543a966485381eb69b
+    m_Address: Art/Characters/Pirate_Male/Pirate_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dd8d2be19f1f5346af6072404bdcd26
+    m_Address: Art/Characters/Pug/Pug
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e99b24f3a91d624eb5069d16a0f7976
+    m_Address: Art/Characters/Chef_Male/Chef_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1eb4760fddbd569499604d5fd94a0e66
+    m_Address: Art/Terrain/hex_road_B/hex_road_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1edf91ee75ddcb34688676a2529d6ac3
+    m_Address: Art/Characters/Casual2_Male/Casual2_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f236bf41b4187249a6d71b0148c1318
+    m_Address: Art/Buildings/building_bridge_B/building_bridge_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 201110330e36faf4797d9cae7e214da7
+    m_Address: Art/Terrain/mountain_C_grass_trees/mountain_C_grass_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20a26052ec90173458ea2eb491902106
+    m_Address: Art/Props/dagger/dagger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20afde6b5294650489ec201b98f16da0
+    m_Address: Art/Props/axe_1handed/axe_1handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2193e4a58912fba46b1ba40d7f4265dd
+    m_Address: Art/Terrain/hex_river_crossing_B_waterless/hex_river_crossing_B_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 220f530b98ddf49439cfc4a2c0dd7819
+    m_Address: Art/Buildings/building_tower_catapult_green/building_tower_catapult_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 222fcba56b3144d4eb963c9768051c49
+    m_Address: Art/Terrain/mountain_A/mountain_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23e5c43996af9004f851e689f77455f1
+    m_Address: Art/Buildings/building_stage_B/building_stage_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2583fd15917206545bc690a606596d60
+    m_Address: Art/Props/weaponrack/weaponrack
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26531ff1deec9464fb3673fd2eb63f1b
+    m_Address: Art/Characters/Worker_Male/Worker_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 268509975b494e14bb8d88b6be097bee
+    m_Address: Art/Buildings/building_home_A_green/building_home_A_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 269c04e8e6260ee4b81209345b70b543
+    m_Address: Art/Terrain/cloud_small/cloud_small
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27dc6a61d8687404398138037b4a4896
+    m_Address: Art/Buildings/building_castle_red/building_castle_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2948487c60bb5494b972f880791f53e3
+    m_Address: Art/Characters/Casual_Male/Casual_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b21f649be133874c807e49eb599ab53
+    m_Address: Art/Characters/Knight_Golden_Female/Knight_Golden_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c77232a03ee8814b88c3588a851acad
+    m_Address: Art/Props/sword_2handed_color/sword_2handed_color
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d270ea928e23914d84fce9df439751b
+    m_Address: Art/Buildings/building_tower_A_red/building_tower_A_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2dacd711f9d2bcc4e9376879b9eb0ead
+    m_Address: Art/Terrain/hex_river_crossing_A/hex_river_crossing_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e467f95cdffa4d4ab6b1af413f33954
+    m_Address: Art/Terrain/hex_road_M/hex_road_M
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f1ac71bbe644c8409db4eb2d7d85d5f
+    m_Address: Art/Buildings/building_watermill_green/building_watermill_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 300971c90d0044e48a98d8c54d754156
+    m_Address: Art/Characters/Ninja_Sand_Female/Ninja_Sand_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 307502458b3b098479738eab54cf158d
+    m_Address: Art/Terrain/hex_road_C/hex_road_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30ea27a785a42174aa70dbb1e03df115
+    m_Address: Art/Terrain/hex_road_F/hex_road_F
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 320fccb87526ab848a1812c4f27c1057
+    m_Address: Art/Characters/Soldier_Male/Soldier_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32571bbdd4b3d1e4faacdeb51cd22b88
+    m_Address: Art/Buildings/danFang/danFang
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3267f61d36551bf43a2789a7be0eeeca
+    m_Address: Art/Buildings/building_tavern_yellow/building_tavern_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32cc6f9605934dc4d986f9611552dc5e
+    m_Address: Art/Props/sword_1handed/sword_1handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 337b28626f428414f99bd902cd344ed3
+    m_Address: Art/Buildings/shanMen/shanMen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33f033a161a82324ba6d337249ef7d6d
+    m_Address: Art/Buildings/building_market_red/building_market_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33fdfb3a36b500b41aef8167197a97e4
+    m_Address: Art/Buildings/building_archeryrange_blue/building_archeryrange_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3542b68239003cf4f8d094234e145b88
+    m_Address: Art/Terrain/hex_water/hex_water
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36124c6244ab0af428c4ff196f03d558
+    m_Address: Art/Buildings/building_tower_B_blue/building_tower_B_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 364e8ff539811a340b44eee4fe669261
+    m_Address: Art/Buildings/building_lumbermill_yellow/building_lumbermill_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36b0ed9fbb33b2e4387db39979122268
+    m_Address: Art/Terrain/hills_B/hills_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37512b6598c7001499b699c9ee0daec1
+    m_Address: Art/Buildings/building_tower_base_blue/building_tower_base_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37cda071ea973fa4c9bd84bfb18115c2
+    m_Address: Art/Terrain/rock/rock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 389fa4fe136bd364ba23e5d1b82d8a4c
+    m_Address: Art/Terrain/hex_road_E/hex_road_E
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38d2c09cf1b665348901bc1469dd97e6
+    m_Address: Art/Props/mug_full/mug_full
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38f253043781b1f4dac5e91859c706b0
+    m_Address: Art/Props/crate_open/crate_open
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a5604e86caee054f9f90c140bc1d5bf
+    m_Address: Art/Buildings/building_tavern_green/building_tavern_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a726fc7951362e489f954df51816a54
+    m_Address: Art/Characters/Rogue_Hooded/Rogue_Hooded
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bce2358aee33e948b414685298bb5c5
+    m_Address: Art/Buildings/building_lumbermill_blue/building_lumbermill_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cb0e2dbdf067db42af8f94730ccba96
+    m_Address: Art/Buildings/lianGongFang/lianGongFang
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d89d18584047274a9162cd9b57251fb
+    m_Address: Art/Buildings/building_barracks_green/building_barracks_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3dc13f609de24a9459899bea0a442955
+    m_Address: Art/Terrain/hex_river_A_waterless/hex_river_A_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3eec4561a1737c840977241f5bf39ae2
+    m_Address: Art/Props/bow/bow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fd245ff362425a4dbcf72fe9d0d3812
+    m_Address: Art/Terrain/hills_C_trees/hills_C_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 404d59100acd13046ac3aa8406da7a1e
+    m_Address: Art/Buildings/building_church_yellow/building_church_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 41c8452a20383c6408e782fc7fa89e8f
+    m_Address: Art/Terrain/tree_single_B/tree_single_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 439c0de2cd5af8f46977f937d813d274
+    m_Address: Art/Terrain/waterplant_B/waterplant_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 456a17a464e7d51419476999af43fc69
+    m_Address: Art/Terrain/waterplant_A/waterplant_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 459ee9a6c4b44c94098e875f2f6d3390
+    m_Address: Art/Characters/Viking_Female/Viking_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45aecb129b3cc5f47b2ce7f5e645b0a3
+    m_Address: Art/Characters/VikingHelmet/VikingHelmet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45b69b401ea20ac40873731f0cb48137
+    m_Address: Art/Props/shield_spikes_color/shield_spikes_color
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 462213afdf0b7ac498ec1570b00c1a1e
+    m_Address: Art/Buildings/building_tower_B_red/building_tower_B_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 47aa68d9793d95b428c7b930b2dce9b9
+    m_Address: Art/Props/pallet/pallet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48b165eaaf7c26c40af106e5478708f7
+    m_Address: Art/Terrain/hex_road_D/hex_road_D
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48ce5a66c0d39ab4e82f0179df8a8d0c
+    m_Address: Art/Buildings/building_tower_B_yellow/building_tower_B_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4951f0341b8b52146a5cff313bf2269d
+    m_Address: Art/Props/axe_2handed/axe_2handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a96ec7aabb114047ae7be6d84ce3693
+    m_Address: Art/Buildings/building_well_green/building_well_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b09dd8c7ce6fca4e991ed7dda4d44a2
+    m_Address: Art/Props/shield_badge/shield_badge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bfaaf38a94f2504984431e880d7e2cd
+    m_Address: Art/Buildings/building_archeryrange_yellow/building_archeryrange_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c7cb2ad4ccd7b04dbf119cca55fb854
+    m_Address: Art/Characters/Casual3_Female/Casual3_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ca553cc770c9b143b4994440925e29e
+    m_Address: Art/Terrain/hex_coast_A_waterless/hex_coast_A_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f41e4f1d40d7c044a47c78198f11976
+    m_Address: Art/Characters/Mage/Mage
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fa781a85a2fd734bb749b43125a0198
+    m_Address: Art/Terrain/hills_A_trees/hills_A_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50b91ad92fb7d3043abf6cb2e7e09535
+    m_Address: Art/Characters/OldClassy_Male/OldClassy_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50e0f1f396d63094cb10de9cc1a0d350
+    m_Address: Art/Characters/Suit_Male/Suit_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52b7f45e138ac7e4eb322686fe109bda
+    m_Address: Art/Characters/Chef_Female/Chef_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52d8851305832114eb87cfe66718acc7
+    m_Address: Art/Terrain/mountain_A_grass/mountain_A_grass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 540bd760b76b4ac4498a6e302db39fb1
+    m_Address: Art/Terrain/hex_road_J/hex_road_J
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54dd040f484826541baa949308ecd8d0
+    m_Address: Art/Props/crate_B_small/crate_B_small
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 563549a49903fd34ba96fdf41d264526
+    m_Address: Art/Characters/Doctor_Female_Young/Doctor_Female_Young
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57ab91e04ad00134f865245aa579a791
+    m_Address: Art/Buildings/wall_corner_B_outside/wall_corner_B_outside
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57ba72b492437ef43927f3fb258cf301
+    m_Address: Art/Terrain/hex_grass_sloped_low/hex_grass_sloped_low
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57eabe86dfa54784ba74add92de79ce2
+    m_Address: Art/Props/shield_round_color/shield_round_color
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59180bda0d5af5140866e3eb2dcc99e0
+    m_Address: Art/Buildings/building_barracks_red/building_barracks_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5987a091f1199734ab9834673a69faa7
+    m_Address: Art/Buildings/cangKu/cangKu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a2d0ff1342cf3b4082c5d01e0e324c9
+    m_Address: Art/Terrain/rock_single_A/rock_single_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a9fc4114eb92d54fa7967eb98d66f1e
+    m_Address: Art/Buildings/shouLan/shouLan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5aa90c56e7f48c04f98fdbd078e4d4d0
+    m_Address: Art/Terrain/hex_river_A_curvy_waterless/hex_river_A_curvy_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d36d5095a0bb214ab6e64e0ae7df8d6
+    m_Address: Art/Characters/Rogue/Rogue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d87ab2d765c4344c8faa87a3b7f86dc
+    m_Address: Art/Characters/Zombie_Male/Zombie_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fe87edcc669be34898a49873228c8a9
+    m_Address: Art/Terrain/mountain_B/mountain_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 616bf45a444890c49a6fce33d8b095ca
+    m_Address: Art/Props/arrow_crossbow_bundle/arrow_crossbow_bundle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 655b973a574bf734584c0e3916db58dc
+    m_Address: Art/Props/crate_B_big/crate_B_big
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65a70bd1ed2bab54b91bce2119644bcf
+    m_Address: Art/Characters/Ninja_Male/Ninja_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65b2d53f7870b644e8955fa6ad2c80d6
+    m_Address: Art/Characters/Casual2_Female/Casual2_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65ff445c25f269b499ee783c18b624cf
+    m_Address: Art/Buildings/building_market_yellow/building_market_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67090c660349e02469ed379641a90ceb
+    m_Address: Art/Characters/Knight_Male/Knight_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 679d0d5624368934186c47d952d7b4a8
+    m_Address: Art/Props/crate_A_small/crate_A_small
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 697e247b71b548c4591e41bad63b37fb
+    m_Address: Art/Terrain/waterplant_C/waterplant_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c40fac6590ec8d47a858a89f0195f1f
+    m_Address: Art/Characters/disciple/disciple
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c5f2b7cb05924c41a8eaa02dc4a4cfb
+    m_Address: Art/Buildings/building_church_red/building_church_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d75814b283d28c448d03e30391aa695
+    m_Address: Art/Buildings/building_market_blue/building_market_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e3cb0a8d67bb4b44bfabbb54e12c478
+    m_Address: Art/Terrain/wildPlant/wildPlant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e7ec6c8b905f6f4bb1db947cabdb946
+    m_Address: Art/Terrain/hex_road_A/hex_road_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ea06128519774f469a6649e81dfd6a5
+    m_Address: Art/Characters/Goblin_Female/Goblin_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ee81c6361081e941bd89572f5b7e06f
+    m_Address: Art/Buildings/building_windmill_red/building_windmill_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fd77929ce17f32408cf264ee834d621
+    m_Address: Art/Terrain/rock_single_E/rock_single_E
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70f438c7de91180498f4eaa2b1a0e8ef
+    m_Address: Art/Terrain/hex_grass/hex_grass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7173eeeba5e08fd419c286733da8d8c6
+    m_Address: Art/Props/smokebomb/smokebomb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72acafdabec45394b96e06295edb6c2f
+    m_Address: Art/Characters/Casual_Female/Casual_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73ab7df1948e0014db9e3ff3d7e7c17a
+    m_Address: Art/Buildings/zhenTai/zhenTai
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74698047e431af64cb07fc95dc8ef98b
+    m_Address: Art/Characters/Doctor_Male_Old/Doctor_Male_Old
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74a077d591213cb45a71b5c19c2d4c4d
+    m_Address: Art/Terrain/hex_river_A_curvy/hex_river_A_curvy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 752ec8c3e5a989d4dab55e9cd9bea04a
+    m_Address: Art/Terrain/mountain_C_grass/mountain_C_grass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75ba424ca678ea54abaf7d4fcbb811e6
+    m_Address: Art/Terrain/hex_coast_E/hex_coast_E
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76c1757b40eb4b94e93c45b0e2b0a41e
+    m_Address: Art/Buildings/building_mine_green/building_mine_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77b3e68a6fe133840ab8afef9860ed53
+    m_Address: Art/Terrain/hill_single_C/hill_single_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7863ed7fbcd83d6438bbe93d93110b7a
+    m_Address: Art/Props/bow_withString/bow_withString
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79e644110572a244dbe63471fff16b8e
+    m_Address: Art/Buildings/building_home_B_green/building_home_B_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c55424dfa918474d9508e6d1a595a92
+    m_Address: Art/Buildings/building_scaffolding/building_scaffolding
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ce9e4588dbe82b49b8d2f6c45b45c7e
+    m_Address: Art/Terrain/tree_single_A/tree_single_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f19fd98e49839648b87e277c9bcfff0
+    m_Address: Art/Characters/Cowboy_Male/Cowboy_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f414919cf8c79241a824ca20d23a1ae
+    m_Address: Art/Characters/Kimono_Female/Kimono_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8012ec9d66a0c5c4e9d2fcde013102c5
+    m_Address: Art/Terrain/hex_road_H/hex_road_H
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 805c279ee0b32334b8ff77f1694fb185
+    m_Address: Art/Buildings/building_mine_red/building_mine_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81f84a5be52835448949800dec5b520e
+    m_Address: Art/Terrain/hex_river_crossing_A_waterless/hex_river_crossing_A_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82b41df227704c04bb57ef750ccd86b5
+    m_Address: Art/Buildings/building_well_yellow/building_well_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83220cd8271fe5142b7c0d459ced55a5
+    m_Address: Art/Terrain/tree_single_A_cut/tree_single_A_cut
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 846216db5d409df41a8471b48e6a289f
+    m_Address: Art/Props/ladder/ladder
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 858b6ca0d7652fe4188ffc682607362b
+    m_Address: Art/Terrain/hex_river_G_waterless/hex_river_G_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 867e405ec0caf974f93d8dabb284d55c
+    m_Address: Art/Terrain/hex_grass_bottom/hex_grass_bottom
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 869fd2fac7f5e9044b830450e25079b5
+    m_Address: Art/Characters/Wizard/Wizard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8745ae4227052aa449c00ffa059efab8
+    m_Address: Art/Buildings/building_archeryrange_red/building_archeryrange_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87bcf38b938b12c41bdd69e82e9b465e
+    m_Address: Art/Buildings/building_tower_A_blue/building_tower_A_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8835cfe2de8a07747986cd8af062f174
+    m_Address: Art/Props/resource_stone/resource_stone
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 886083db2b5784549bddf2113148c3f1
+    m_Address: Art/Buildings/building_watermill_yellow/building_watermill_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89214f69c067d9742802d7311ffb90f6
+    m_Address: Art/Props/crate_long_B/crate_long_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 897ec59e291d3834481e635254f55063
+    m_Address: Art/Terrain/hex_river_D/hex_river_D
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89943d7bac04dd34dae7e3ca5adfa4cc
+    m_Address: Art/Terrain/hex_river_H_waterless/hex_river_H_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89bbfbbd269115f43b24ac61cd04c8a8
+    m_Address: Art/Terrain/waterlily_A/waterlily_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a6a5d7159bba7e4ea8d6625546af76c
+    m_Address: Art/Characters/beast/beast
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ad4ac4d59c8284468d56b09b0693e89
+    m_Address: Art/Buildings/lianQiFang/lianQiFang
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b9140ddf2f559142b524cf4707a0611
+    m_Address: Art/Characters/Kimono_Male/Kimono_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bb7bad05eb370c4cb44e131afdb70d6
+    m_Address: Art/Props/arrow_bow/arrow_bow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8be2426f721a4d34a877a68562cd0c65
+    m_Address: Art/Buildings/building_dirt/building_dirt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e011d8e97b53774bb923ccbf968fe91
+    m_Address: Art/Props/arrow_bow_bundle/arrow_bow_bundle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e1370a8dec63a14a84aa01a672f8e20
+    m_Address: Art/Buildings/fence_stone_straight_gate/fence_stone_straight_gate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e2db077520c4e24b97a27d6752303a3
+    m_Address: Art/Buildings/building_barracks_yellow/building_barracks_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e4b6fad5c86a384e9142912adf8fb97
+    m_Address: Art/Buildings/building_stage_A/building_stage_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e4f84fe947ce6646bd7ca21f5c12ce8
+    m_Address: Art/Buildings/building_mine_blue/building_mine_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8efc167146f6b514da9c79a0f055f5ff
+    m_Address: Art/Characters/Soldier_Female/Soldier_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f662de0017524743a225429edaf6612
+    m_Address: Art/Terrain/hill_single_B/hill_single_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9021c4790d369074bacf661b7232bba3
+    m_Address: Art/Terrain/rock_single_B/rock_single_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 914310e439101ce4899c208a59fc5a2c
+    m_Address: Art/Terrain/hex_coast_C/hex_coast_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9164eb8cb3361ca4ba1db77f1cfa2eb4
+    m_Address: Art/Terrain/hex_river_I_waterless/hex_river_I_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91ff201922d716a49a03a3a2f0622998
+    m_Address: Art/Terrain/trees_B_small/trees_B_small
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 937a7bb9c44c27f4e999ea38f6ccb783
+    m_Address: Art/Characters/Doctor_Female_Old/Doctor_Female_Old
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93872d7d5c2049043b3079107b310d78
+    m_Address: Art/Characters/OldClassy_Female/OldClassy_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94fb5f7bef4fa424e8c78f09c09afa40
+    m_Address: Art/Buildings/building_windmill_green/building_windmill_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9515567b99cffdf438c6aa989493b2e9
+    m_Address: Art/Terrain/hill_single_A/hill_single_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 953b9fb9b13aa9348be839f17f919514
+    m_Address: Art/Terrain/mountain_C/mountain_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95cbee6a489e74c40b4bb8b8cb445819
+    m_Address: Art/Buildings/fence_wood_straight/fence_wood_straight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96827ec89da47e94898eb64aa1e2e15c
+    m_Address: Art/Buildings/building_mine_yellow/building_mine_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9779de79e71ba714c94e324734315cfe
+    m_Address: Art/Terrain/hills_B_trees/hills_B_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97e8924bd3d16a74892ffe51447730a1
+    m_Address: Art/Buildings/building_home_B_yellow/building_home_B_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97f139d1626c36e40b1a319d2ebeb0e2
+    m_Address: Art/Props/crate_long_C/crate_long_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98c150ce683c410469c1f643aac34013
+    m_Address: Art/Characters/Suit_Female/Suit_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ac6657876713cf4d98a79e075590326
+    m_Address: Art/Buildings/fence_stone_straight/fence_stone_straight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ad3cb71b0aee2847863c310817eac2b
+    m_Address: Art/Buildings/building_tower_catapult_yellow/building_tower_catapult_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9badc0d1bbf532e43b511fd6eb30433e
+    m_Address: Art/Buildings/wall_straight_gate/wall_straight_gate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9bb05821c5ac08b45b76c656fb93db06
+    m_Address: Art/Buildings/building_windmill_yellow/building_windmill_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d602ff6dd9e0744099f3bbca6f11b50
+    m_Address: Art/Buildings/fuShi/fuShi
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d6954002a7bd2843bba114d29672355
+    m_Address: Art/Characters/Casual3_Male/Casual3_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9dbde8857bd2c3a49962c35b3de01704
+    m_Address: Art/Terrain/rock_single_C/rock_single_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f2fc2211be1d99489259ae21534092f
+    m_Address: Art/Characters/Ranger/Ranger
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0a6224279b89bd4e8e24799b05d5fd9
+    m_Address: Art/Props/barrel/barrel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1af4206753bb0044a6a8af0af6f107c
+    m_Address: Art/Props/shield_badge_color/shield_badge_color
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1b121e07c62b9146a19107a55d5697b
+    m_Address: Art/Terrain/hex_grass_sloped_high/hex_grass_sloped_high
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2566e5ed659cb34fa11363c42ceabd7
+    m_Address: Art/Buildings/building_home_A_yellow/building_home_A_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a28a46d5d8d6edd42952518b2438e0a7
+    m_Address: Art/Terrain/hex_river_L/hex_river_L
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2c93215d1735934b822c7926d1a3955
+    m_Address: Art/Buildings/daDian/daDian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a328b9853838739499dba886300d11f0
+    m_Address: Art/Terrain/hex_river_E/hex_river_E
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3af751d36e1b3346a6cad5459d59a48
+    m_Address: Art/Terrain/hex_river_I/hex_river_I
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3f1ad20d19ccd244a8aa24f1893e6eb
+    m_Address: Art/Characters/Cowboy_Hair/Cowboy_Hair
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a437d1d9c49b1314f8a644b9ae0638f1
+    m_Address: Art/Terrain/hills_A/hills_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6892927dc672294e88538dbb97ff1ea
+    m_Address: Art/Terrain/trees_A_cut/trees_A_cut
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6d204e7208260f42939b3bfb7adedfd
+    m_Address: Art/Terrain/trees_A_medium/trees_A_medium
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6d53b61e8e8b2445bf15b6cd5e0fd3f
+    m_Address: Art/Buildings/building_castle_blue/building_castle_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a701eb9a4ab07b240b03d5ce7c8bf6e9
+    m_Address: Art/Terrain/hex_river_L_waterless/hex_river_L_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a75933b522c2f9c4488d9cffdfa312c1
+    m_Address: Art/Buildings/building_tower_base_yellow/building_tower_base_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8096ea52023b924db8fe1672dec8c3f
+    m_Address: Art/Buildings/building_tavern_blue/building_tavern_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a815ee025ad19554a99aec4299977614
+    m_Address: Art/Terrain/hex_road_I/hex_road_I
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a837d19a697d138419b77e2255abd4bd
+    m_Address: Art/Terrain/trees_B_medium/trees_B_medium
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a86536bf90e13b643979ff39320494f5
+    m_Address: Art/Terrain/ruin/ruin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a884dcb7a2db6e74cb477130ce38621a
+    m_Address: Art/Buildings/building_bridge_A/building_bridge_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a886dc60a9895d44bb95e8b16d4c6105
+    m_Address: Art/Buildings/building_tower_catapult_blue/building_tower_catapult_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aad52e49168d43c41a66020084f69ab6
+    m_Address: Art/Terrain/hex_river_F_waterless/hex_river_F_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab21bdb6fe9093c449fffabd3a206f8b
+    m_Address: Art/Terrain/hex_river_J_waterless/hex_river_J_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab38503acf3cbd948b0e8549e7867fc6
+    m_Address: Art/Terrain/hex_coast_B/hex_coast_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac3e323494781a242bb99a8d62da517b
+    m_Address: Art/Props/crossbow_2handed/crossbow_2handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad289aaadc9ab5a48ba68c93d2c58ed8
+    m_Address: Art/Terrain/hex_coast_B_waterless/hex_coast_B_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adb5824ba56b83d40a3a4bde1d0c52e9
+    m_Address: Art/Characters/Goblin_Male/Goblin_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae15e43d7abf62946a79b6fb81525f7a
+    m_Address: Art/Terrain/tree_single_B_cut/tree_single_B_cut
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae285d381774c2d44af7383ddc4d47c4
+    m_Address: Art/Terrain/hex_road_G/hex_road_G
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aecacadbdf724cc4b915f41eea71b4df
+    m_Address: Art/Props/shield_square/shield_square
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af471cafa2541f349ad5894bf84a9d85
+    m_Address: Art/Buildings/cangJingGe/cangJingGe
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b04e7d2c77324474aa31cd107d478eff
+    m_Address: Art/Props/quiver/quiver
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b08823d9a8308d540a8577b9d7892a9d
+    m_Address: Art/Props/sword_2handed/sword_2handed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0bb0a082098f5a43992e02002533469
+    m_Address: Art/Props/wand/wand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b137770e0001fd740ad8302e0a7e6db8
+    m_Address: Art/Terrain/rock_single_D/rock_single_D
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b40de08c21e925145830e9839a67d67f
+    m_Address: Art/Props/staff/staff
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b57efe85c249fc044b22cd7177c2bed3
+    m_Address: Art/Props/flag_blue/flag_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6b9cb806ab9eeb4d800a3b4eb3affcf
+    m_Address: Art/Buildings/building_tower_B_green/building_tower_B_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6d0fed6a68d4c04ca57d38654029e52
+    m_Address: Art/Characters/Chef_Hat/Chef_Hat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b72349ac0aa957e43a9cfd413d12a555
+    m_Address: Art/Characters/Witch/Witch
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b789961a633e9fc409560b9e2ccb1a96
+    m_Address: Art/Props/mug_empty/mug_empty
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b841305fe38f2e54a97ba029e383e9e1
+    m_Address: Art/Terrain/hex_river_J/hex_river_J
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8766444ffc68bc41b101eec8ac5e72b
+    m_Address: Art/Buildings/wall_corner_A_gate/wall_corner_A_gate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb9961bddccef2c4f8dfd3f329c68825
+    m_Address: Art/Props/resource_lumber/resource_lumber
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbc3e8890ac731c468777bb9b8e3e5b8
+    m_Address: Art/Terrain/hex_river_D_waterless/hex_river_D_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc4e58b4c76b7f44cab1faf41633bd22
+    m_Address: Art/Characters/Ninja_Male_Hair/Ninja_Male_Hair
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc559394e3e99ad4eadbea0632b122ec
+    m_Address: Art/Terrain/hex_coast_E_waterless/hex_coast_E_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd0cad8b2cff237409bb41e9a596d0d7
+    m_Address: Art/Props/bucket_arrows/bucket_arrows
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd29670ba81244e47a589c777d847a35
+    m_Address: Art/Buildings/diZiJuSuo/diZiJuSuo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdfa0cae3731b9944a27bac7e7ecc528
+    m_Address: Art/Buildings/building_castle_yellow/building_castle_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bea65df1a23a93140a06219734f4ad46
+    m_Address: Art/Buildings/building_lumbermill_red/building_lumbermill_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c076c164943b4a244996fb515503073d
+    m_Address: Art/Terrain/hex_river_A/hex_river_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1013cdeb416cc44395c43999b9f2fb6
+    m_Address: Art/Characters/Pirate_Female/Pirate_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1a38d2324e1c7346a446ac66af31b03
+    m_Address: Art/Props/spellbook_closed/spellbook_closed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c455e52e53028084ab53250193aaf0fd
+    m_Address: Art/Buildings/wall_corner_A_inside/wall_corner_A_inside
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c494dcc7144d0fd438aec1ae46a58f3c
+    m_Address: Art/Terrain/hills_C/hills_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5330461ae8c09e47a6f3836861f24ed
+    m_Address: Art/Terrain/hex_coast_D/hex_coast_D
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c679966211608e448a1a268778247a32
+    m_Address: Art/Buildings/fence_wood_straight_gate/fence_wood_straight_gate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6b57b1df264951439989f2c6f962749
+    m_Address: Art/Terrain/trees_B_cut/trees_B_cut
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c81bc68abd1773b47b1f7d44b3966177
+    m_Address: Art/Terrain/mountain_A_grass_trees/mountain_A_grass_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c95a04d3b5ee8c9479a49907ae80dff7
+    m_Address: Art/Buildings/building_tower_catapult_red/building_tower_catapult_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c95eef2df0d33784aa407bffddea7ee2
+    m_Address: Art/Buildings/building_church_green/building_church_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9be2b372eef5ea419437f3780f1d375
+    m_Address: Art/Buildings/building_tower_base_green/building_tower_base_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca81dcdf4913fba409e1922040c4f956
+    m_Address: Art/Props/shield_spikes/shield_spikes
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccd4d50322a741f42b695ed24047b0f2
+    m_Address: Art/Props/shield_square_color/shield_square_color
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd061ed6b884f734ca06dd9cc054b859
+    m_Address: Art/Terrain/hex_river_B/hex_river_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd7013ea38128294d85b55f906e97ff2
+    m_Address: Art/Props/shield_round/shield_round
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf04b0d6e7ca304448ec49c644836c5b
+    m_Address: Art/Buildings/building_archeryrange_green/building_archeryrange_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0d1b4101f2fbf643b3eec84e6857fe2
+    m_Address: Art/Terrain/hex_river_B_waterless/hex_river_B_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1425e677a1661947bae386533191f47
+    m_Address: Art/Terrain/land/land
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1530b43e4ee7214597a0e66bcee989b
+    m_Address: Art/Buildings/zhangMenDongFu/zhangMenDongFu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1947bd2f2b5e0b419b6ee49e1e34bcc
+    m_Address: Art/Characters/Casual_Bald/Casual_Bald
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1948ff845afa164a87599a410482a84
+    m_Address: Art/Buildings/building_well_blue/building_well_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1a51add51260d745ba6fd1d4518aedf
+    m_Address: Art/Props/spellbook_open/spellbook_open
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4828f57e3cb3e64a81b4a91ede8078e
+    m_Address: Art/Buildings/building_tavern_red/building_tavern_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5163369e0981ee41a59208e8225db4a
+    m_Address: Art/Props/bucket_empty/bucket_empty
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d65bea5e6fe25384a8094c4f727bf192
+    m_Address: Art/Buildings/building_watermill_red/building_watermill_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6c60918f7bca63489fe466ed9254d3e
+    m_Address: Art/Characters/Viking_Male/Viking_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7e30b94c2260a444a3b8279d77044fa
+    m_Address: Art/Buildings/building_blacksmith_yellow/building_blacksmith_yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7f7a56398e1fba49b31977ebbc4b589
+    m_Address: Art/Terrain/vein/vein
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8509f6b42f06314e8f2b25fef713760
+    m_Address: Art/Props/crate_long_A/crate_long_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9262dcb3f2db434f9e5582a6fbd741c
+    m_Address: Art/Terrain/hex_river_C/hex_river_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9e2b5a28874df847ae3059a2447c26c
+    m_Address: Art/Terrain/hex_road_A_sloped_high/hex_road_A_sloped_high
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da4529fee2cd1e149841944929628478
+    m_Address: Art/Terrain/hex_river_crossing_B/hex_river_crossing_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da8890988983799448099bdf4f3a1f09
+    m_Address: Art/Characters/BaseCharacter/BaseCharacter
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dad40619ae434404f90eb8f0cdf2a9e7
+    m_Address: Art/Buildings/building_destroyed/building_destroyed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db5f703e546c77143abbc38cf8faee47
+    m_Address: Art/Terrain/hex_river_H/hex_river_H
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dba88ebb0efe1114c8272f18a7b43038
+    m_Address: Art/Buildings/building_lumbermill_green/building_lumbermill_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc0fc3b1c23dec4458e4dd419a92a30b
+    m_Address: Art/Characters/Elf/Elf
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd4ad59fc4ebd3947b8ef0d2dfd15d1d
+    m_Address: Art/Characters/Knight/Knight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddfa6528a73dd60408fdabb231c0e726
+    m_Address: Art/Buildings/yaoPu/yaoPu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de4ff80879ee800449b13155feb05d3f
+    m_Address: Art/Buildings/building_watermill_blue/building_watermill_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df15559c9427dec4a9aca0b06bd8b1a7
+    m_Address: Art/Terrain/water/water
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0697d8cad7dc0c458f3b1078ce12c39
+    m_Address: Art/Characters/master/master
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0f96a6d4d23a844b9e90a4eef498ffe
+    m_Address: Art/Characters/Cowboy_Female/Cowboy_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e171ef3fd99221148a4fdcd3b45c0827
+    m_Address: Art/Characters/Knight_Golden_Male/Knight_Golden_Male
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1c13adc463058844aa39c6d4ede0a5f
+    m_Address: Art/Buildings/building_market_green/building_market_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5412ec7d86a76a4d8e9aeabc80cde2e
+    m_Address: Art/Terrain/hex_river_K/hex_river_K
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5863f58d49141c42bc90f3d065d1a62
+    m_Address: Art/Props/sack/sack
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5c4569b49075e848a915f538fc99516
+    m_Address: Art/Props/shield_round_barbarian/shield_round_barbarian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e807f483151ebab43bfefc6f0ac940e0
+    m_Address: Art/Buildings/building_grain/building_grain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e85b966b7c86f1b43855951b6bd1b5a6
+    m_Address: Art/Characters/Ninja_Sand/Ninja_Sand
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb06bb42f7eb9ae44b52d3bc6bf0f80b
+    m_Address: Art/Terrain/mountain_B_grass_trees/mountain_B_grass_trees
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebceb01eaf5862f4c853e3b51047a504
+    m_Address: Art/Buildings/building_well_red/building_well_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eca7c66d95e05f746b637ac57d1f92f6
+    m_Address: Art/Terrain/hex_river_E_waterless/hex_river_E_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edb0f414469da0c4ab3a820d9552a6a2
+    m_Address: Art/Props/arrow_crossbow/arrow_crossbow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edb9696522562a549b70d7fce269e323
+    m_Address: Art/Buildings/building_tower_A_green/building_tower_A_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef178dbbf6c785046bef375444c9f8b3
+    m_Address: Art/Buildings/yiShiTang/yiShiTang
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef354d76c6c281a4099389597a2a9212
+    m_Address: Art/Terrain/trees_A_large/trees_A_large
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f075f4570684d6a42947310721f460c7
+    m_Address: Art/Props/flag_red/flag_red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5d717afd59aa0540b38719574dc010d
+    m_Address: Art/Terrain/hex_river_F/hex_river_F
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6df9028cd5bf9749b3eb906a0407b17
+    m_Address: Art/Buildings/building_windmill_blue/building_windmill_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6fb6e710bdb1224fb0d0b7bd587a216
+    m_Address: Art/Terrain/hex_coast_A/hex_coast_A
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f78c3351a12588e4f85a6df5024f5616
+    m_Address: Art/Terrain/hex_river_C_waterless/hex_river_C_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f85849243899dc94fa3f2d1ff5d609da
+    m_Address: Art/Buildings/building_stage_C/building_stage_C
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f90f6ab26a3333a43b6ef64d96cf1d1f
+    m_Address: Art/Terrain/hex_river_K_waterless/hex_river_K_waterless
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9a64e4ea6256dd49a9dcc1873559472
+    m_Address: Art/Terrain/hex_road_A_sloped_low/hex_road_A_sloped_low
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9ec52ad470e16044b5925b103010d02
+    m_Address: Art/Terrain/cloud_big/cloud_big
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faa3b01552d533b469976b3ee78b48a3
+    m_Address: Art/Buildings/building_barracks_blue/building_barracks_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fae4441997ec26842a57b5135dfc7969
+    m_Address: Art/Characters/BlueSoldier_Female/BlueSoldier_Female
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc3349626ce259444a0622992f777446
+    m_Address: Art/Terrain/waterlily_B/waterlily_B
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdb94e6640e80cd468d2a6e18d867304
+    m_Address: Art/Terrain/trees_A_small/trees_A_small
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdd5c2b34eda48040945b4a7b44030d2
+    m_Address: Art/Buildings/kuangDong/kuangDong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff8026a3e00ce7641a54c31e9e65cdfd
+    m_Address: Art/Props/crate_long_empty/crate_long_empty
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 6128cc708f2a31b4abed3bdea3b51468, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4183b0fbd8cc0c040b9971c526c6ca14, type: 2}

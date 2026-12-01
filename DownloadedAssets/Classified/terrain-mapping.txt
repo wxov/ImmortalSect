@@ -1,0 +1,11 @@
+# 地形 key → 模型 映射表
+# 用法：Unity 菜单 ImmortalSect/美术资源/按映射表导入地形… 选择本文件即可一键导入
+# 格式：key=相对路径（相对本文件所在目录）
+# 模型来源：KayKit Medieval Hexagon（hex_* 为六边形地块，仅占位）
+
+rock=Terrain/rock_single_A/rock_single_A.fbx
+water=Terrain/hex_water/hex_water.fbx
+vein=Terrain/rock_single_B/rock_single_B.fbx
+wildPlant=Terrain/tree_single_A/tree_single_A.fbx
+ruin=Buildings/building_destroyed/building_destroyed.fbx
+land=Terrain/hex_grass/hex_grass.fbx

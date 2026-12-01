@@ -1,0 +1,78 @@
+{
+  "id": 3002,
+  "key": "Recipe",
+  "names": [
+    "id",
+    "key",
+    "profession",
+    "input",
+    "output",
+    "time"
+  ],
+  "types": [
+    "int",
+    "string",
+    "string",
+    "string",
+    "string",
+    "int"
+  ],
+  "data": [
+    [
+      30020001,
+      "zhongZhi_lingZhi",
+      "zhongZhi",
+      "lingShi:5",
+      "lingZhi:1",
+      3
+    ],
+    [
+      30020002,
+      "zhongZhi_caoYao",
+      "zhongZhi",
+      "lingShi:3",
+      "caoYao:1",
+      3
+    ],
+    [
+      30020003,
+      "lianDan_xiuLianDan",
+      "lianDan",
+      "caoYao:2",
+      "danYao:1",
+      5
+    ],
+    [
+      30020004,
+      "lianDan_tuPoDan",
+      "lianDan",
+      "caoYao:5,lingShi:50",
+      "danYao:1",
+      10
+    ],
+    [
+      30020005,
+      "lianQi_faJian",
+      "lianQi",
+      "kuangShi:3,lingShi:100",
+      "faBao:1",
+      8
+    ],
+    [
+      30020006,
+      "fuLu_gongFu",
+      "fuLu",
+      "caoYao:1,lingShi:10",
+      "fuLu:1",
+      2
+    ],
+    [
+      30020007,
+      "yuShou_lingShou",
+      "yuShou",
+      "caoYao:3",
+      "lingShou:1",
+      6
+    ]
+  ]
+}

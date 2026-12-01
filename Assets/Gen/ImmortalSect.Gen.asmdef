@@ -1,0 +1,16 @@
+{
+    "name": "ImmortalSect.Gen",
+    "rootNamespace": "ImmortalSect.Gen",
+    "references": [
+        "GUID:d2958d11da2c74f49be75c8c687cdb56"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Prefabs_UI
+  m_EditorClassIdentifier: 
+  m_GroupName: Prefabs_UI
+  m_GUID: 8973bad3a642d9d44a3047f0248815ef
+  m_SerializeEntries:
+  - m_GUID: 001cbb1668ab58f40bdb0414248a242d
+    m_Address: UI/InGame/QuestPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15ca9e62cc1c41942bd74e041987bd73
+    m_Address: UI/InGame/RecruitPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1aa4538cfae8c19428855d48de074c3f
+    m_Address: UI/System/SettingsPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22f05d325b1d29e44bf4205a7692604f
+    m_Address: UI/System/PausePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 258648f61e3ba0b42900ef60bd1c396a
+    m_Address: UI/InGame/HUD
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 286437ff47aee194fa6aa7c619384411
+    m_Address: UI/InGame/DisciplePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 327f7f9b9aaa9894bb8e50b15c519f1c
+    m_Address: UI/InGame/BuildingPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b3b9c047a7f63e46aa61d128e27d457
+    m_Address: UI/MainMenu/MainMenu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ebf4d1decadaec4290a49edcd9fd9c0
+    m_Address: UI/Cards/SaveSlotItem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6089d35a07c15c341b71ca307dfb66ec
+    m_Address: UI/Common/UIRoot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66495fe9ec131db46a438f07cfb1cb91
+    m_Address: UI/Common/TipsItem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87d33460653386f4ab388efe97ed2d2d
+    m_Address: UI/InGame/BuildPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90a0899335868b044b06ea5763297b87
+    m_Address: UI/Common/MenuDrawer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 932003dec348321449b58b4062c64bfd
+    m_Address: UI/MainMenu/SaveSelectPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94b6a20d9660b6b44823de436fc24e60
+    m_Address: UI/Cards/QuestItem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94e201a5f21615a469dff7d1b058cc1d
+    m_Address: UI/Common/ConfirmModal
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab88a6b1f0666144cb977a4426b24739
+    m_Address: UI/InGame/HeroPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5d377dd1de2d1647bf609261b1cc883
+    m_Address: UI/Common/TipsContainer
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6615c60f7db1a14f8c1ec33433213dc
+    m_Address: UI/InGame/GuidePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be605d8d5295152468dfd0122d637dfa
+    m_Address: UI/InGame/WarehousePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1c45f24834657642bf7355d0e2d945c
+    m_Address: UI/MainMenu/NewGamePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca733c26c61e99b45ac1e4edb26bce04
+    m_Address: UI/Cards/DiscipleCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cdd7c852e6c97514cb3cc04045079413
+    m_Address: UI/InGame/WorldMapPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf8869d0668dc774fa0b149a6f918012
+    m_Address: UI/Cards/ResourceSlot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfa238cae97baa94fa2671192890fbf9
+    m_Address: UI/Cards/WorkOrderItem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e42f6b9c4abf64141aaac6229e8916cf
+    m_Address: UI/InGame/WorkOrderPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - hotupdate
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 6128cc708f2a31b4abed3bdea3b51468, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 44c62095ebbd70343a6c3f6af68b5fe8, type: 2}

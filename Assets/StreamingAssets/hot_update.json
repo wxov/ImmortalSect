@@ -1,0 +1,8 @@
+﻿{
+  "version": "1.1.0",
+  "resourceVersion": "1",
+  "remoteUrl": "http://127.0.0.1:8000/",
+  "enableStartupCheck": true,
+  "downloadKeys": ["hotupdate"],
+  "hotUpdate": { "dll": "ImmortalSect.HotUpdate.dll.bytes", "md5": "65f8c55b9fabd1c55be414cc526e59bc" }
+}

@@ -1,0 +1,600 @@
+{
+  "id": 9901,
+  "key": "Localization",
+  "names": [
+    "key",
+    "zhCN",
+    "zhTW",
+    "enUS"
+  ],
+  "types": [
+    "string",
+    "string",
+    "string",
+    "string"
+  ],
+  "data": [
+    [
+      "2001_Attribute_name_20010001",
+      "灵力",
+      "靈力",
+      "Spiritual Power"
+    ],
+    [
+      "2001_Attribute_name_20010002",
+      "灵根",
+      "靈根",
+      "Spirit Root"
+    ],
+    [
+      "2001_Attribute_name_20010003",
+      "魂力",
+      "魂力",
+      "Soul Power"
+    ],
+    [
+      "2001_Attribute_name_20010004",
+      "根骨",
+      "根骨",
+      "Bone Constitution"
+    ],
+    [
+      "2001_Attribute_name_20010005",
+      "悟性",
+      "悟性",
+      "Comprehension"
+    ],
+    [
+      "2001_Attribute_name_20010006",
+      "体魄",
+      "體魄",
+      "Physique"
+    ],
+    [
+      "2001_Attribute_name_20010007",
+      "机缘",
+      "機緣",
+      "Fortune"
+    ],
+    [
+      "3001_Profession_name_30010001",
+      "种植",
+      "種植",
+      "Planting"
+    ],
+    [
+      "3001_Profession_name_30010002",
+      "炼器",
+      "煉器",
+      "Artifact Refining"
+    ],
+    [
+      "3001_Profession_name_30010003",
+      "炼丹",
+      "煉丹",
+      "Alchemy"
+    ],
+    [
+      "3001_Profession_name_30010004",
+      "阵法",
+      "陣法",
+      "Formations"
+    ],
+    [
+      "3001_Profession_name_30010005",
+      "符箓",
+      "符籙",
+      "Talismans"
+    ],
+    [
+      "3001_Profession_name_30010006",
+      "法术",
+      "法術",
+      "Spells"
+    ],
+    [
+      "3001_Profession_name_30010007",
+      "御兽",
+      "御獸",
+      "Beast Taming"
+    ],
+    [
+      "3003_Resource_name_30030001",
+      "灵石",
+      "靈石",
+      "Spirit Stone"
+    ],
+    [
+      "3003_Resource_name_30030002",
+      "灵植",
+      "靈植",
+      "Spirit Herb"
+    ],
+    [
+      "3003_Resource_name_30030003",
+      "草药",
+      "草藥",
+      "Medicinal Herb"
+    ],
+    [
+      "3003_Resource_name_30030004",
+      "丹药",
+      "丹藥",
+      "Pill"
+    ],
+    [
+      "3003_Resource_name_30030005",
+      "法宝",
+      "法寶",
+      "Artifact"
+    ],
+    [
+      "3003_Resource_name_30030006",
+      "符箓",
+      "符籙",
+      "Talisman"
+    ],
+    [
+      "3003_Resource_name_30030007",
+      "灵兽",
+      "靈獸",
+      "Spirit Beast"
+    ],
+    [
+      "4001_Building_name_40010001",
+      "大殿",
+      "大殿",
+      "Great Hall"
+    ],
+    [
+      "4001_Building_name_40010002",
+      "灵泉",
+      "靈泉",
+      "Spirit Spring"
+    ],
+    [
+      "4001_Building_name_40010003",
+      "山门",
+      "山門",
+      "Sect Gate"
+    ],
+    [
+      "4001_Building_name_40010004",
+      "掌门洞府",
+      "掌門洞府",
+      "Leader's Cave Dwelling"
+    ],
+    [
+      "4001_Building_name_40010005",
+      "练功房",
+      "練功房",
+      "Training Room"
+    ],
+    [
+      "4001_Building_name_40010006",
+      "藏经阁",
+      "藏經閣",
+      "Scripture Pavilion"
+    ],
+    [
+      "4001_Building_name_40010007",
+      "灵田",
+      "靈田",
+      "Spirit Field"
+    ],
+    [
+      "4001_Building_name_40010008",
+      "药圃",
+      "藥圃",
+      "Herb Garden"
+    ],
+    [
+      "4001_Building_name_40010009",
+      "炼器坊",
+      "煉器坊",
+      "Artifact Workshop"
+    ],
+    [
+      "4001_Building_name_40010010",
+      "丹房",
+      "丹房",
+      "Alchemy Room"
+    ],
+    [
+      "4001_Building_name_40010011",
+      "阵台",
+      "陣台",
+      "Formation Platform"
+    ],
+    [
+      "4001_Building_name_40010012",
+      "符室",
+      "符室",
+      "Talisman Chamber"
+    ],
+    [
+      "4001_Building_name_40010013",
+      "兽栏",
+      "獸欄",
+      "Beast Pen"
+    ],
+    [
+      "4001_Building_name_40010014",
+      "矿洞",
+      "礦洞",
+      "Mine"
+    ],
+    [
+      "4001_Building_name_40010015",
+      "护山大阵",
+      "護山大陣",
+      "Mountain Guarding Formation"
+    ],
+    [
+      "4001_Building_name_40010016",
+      "弟子居所",
+      "弟子居所",
+      "Disciple Quarters"
+    ],
+    [
+      "4001_Building_name_40010017",
+      "仓库",
+      "倉庫",
+      "Warehouse"
+    ],
+    [
+      "4001_Building_name_40010018",
+      "议事堂",
+      "議事堂",
+      "Council Hall"
+    ],
+    [
+      "5001_Realm_name_50010001",
+      "练气",
+      "練氣",
+      "Qi Refining"
+    ],
+    [
+      "5001_Realm_name_50010002",
+      "筑基",
+      "築基",
+      "Foundation Building"
+    ],
+    [
+      "5001_Realm_name_50010003",
+      "金丹",
+      "金丹",
+      "Golden Core"
+    ],
+    [
+      "5001_Realm_name_50010004",
+      "元婴",
+      "元嬰",
+      "Nascent Soul"
+    ],
+    [
+      "5001_Realm_name_50010005",
+      "化神",
+      "化神",
+      "Spirit Transformation"
+    ],
+    [
+      "5001_Realm_name_50010006",
+      "炼虚",
+      "煉虛",
+      "Void Refining"
+    ],
+    [
+      "5001_Realm_name_50010007",
+      "合体",
+      "合體",
+      "Body Integration"
+    ],
+    [
+      "5001_Realm_name_50010008",
+      "大乘",
+      "大乘",
+      "Great Vehicle"
+    ],
+    [
+      "5001_Realm_name_50010009",
+      "渡劫",
+      "渡劫",
+      "Tribulation Crossing"
+    ],
+    [
+      "6001_Task_desc_60010001",
+      "修复大殿",
+      "修復大殿",
+      "Repair the Great Hall"
+    ],
+    [
+      "6001_Task_desc_60010002",
+      "收获10株灵植",
+      "收穫10株靈植",
+      "Harvest 10 spirit herbs"
+    ],
+    [
+      "6001_Task_desc_60010003",
+      "建成丹房",
+      "建成丹房",
+      "Build the Alchemy Room"
+    ],
+    [
+      "6001_Task_desc_60010004",
+      "收获灵植",
+      "收穫靈植",
+      "Harvest spirit herbs"
+    ],
+    [
+      "6001_Task_desc_60010005",
+      "炼制丹药",
+      "煉製丹藥",
+      "Refine pills"
+    ],
+    [
+      "6001_Task_desc_60010006",
+      "丹方残页(限时)",
+      "丹方殘頁(限時)",
+      "Pill recipe fragment (timed)"
+    ],
+    [
+      "7001_Event_name_70010001",
+      "丹方残页",
+      "丹方殘頁",
+      "Pill Recipe Fragment"
+    ],
+    [
+      "7001_Event_tipText_70010001",
+      "机缘得丹方残页",
+      "機緣得丹方殘頁",
+      "You found a pill recipe fragment by chance"
+    ],
+    [
+      "7001_Event_name_70010002",
+      "妖兽袭扰",
+      "妖獸襲擾",
+      "Beast Raid"
+    ],
+    [
+      "7001_Event_tipText_70010002",
+      "妖兽袭扰灵田",
+      "妖獸襲擾靈田",
+      "Beasts raid the spirit field"
+    ],
+    [
+      "7001_Event_name_70010003",
+      "访客求丹",
+      "訪客求丹",
+      "Visitor Seeking Pills"
+    ],
+    [
+      "7001_Event_tipText_70010003",
+      "访客求丹",
+      "訪客求丹",
+      "A visitor asks for pills"
+    ],
+    [
+      "7001_Event_name_70010004",
+      "天降机缘",
+      "天降機緣",
+      "Heaven-sent Fortune"
+    ],
+    [
+      "7001_Event_tipText_70010004",
+      "天降机缘",
+      "天降機緣",
+      "Fortune descends from heaven"
+    ],
+    [
+      "global_ui_confirm_0001",
+      "确定",
+      "確定",
+      "Confirm"
+    ],
+    [
+      "global_ui_cancel_0002",
+      "取消",
+      "取消",
+      "Cancel"
+    ],
+    [
+      "global_ui_close_0003",
+      "关闭",
+      "關閉",
+      "Close"
+    ],
+    [
+      "global_ui_back_0004",
+      "返回",
+      "返回",
+      "Back"
+    ],
+    [
+      "global_ui_save_0005",
+      "保存",
+      "保存",
+      "Save"
+    ],
+    [
+      "global_ui_load_0006",
+      "读取",
+      "讀取",
+      "Load"
+    ],
+    [
+      "global_ui_settings_0007",
+      "设置",
+      "設定",
+      "Settings"
+    ],
+    [
+      "global_ui_resume_0008",
+      "继续游戏",
+      "繼續遊戲",
+      "Resume"
+    ],
+    [
+      "global_ui_new_game_0009",
+      "开始游戏",
+      "開始遊戲",
+      "New Game"
+    ],
+    [
+      "global_ui_select_save_0010",
+      "选择存档",
+      "選擇存檔",
+      "Select Save"
+    ],
+    [
+      "global_ui_quit_0011",
+      "退出游戏",
+      "退出遊戲",
+      "Quit"
+    ],
+    [
+      "global_ui_pause_0012",
+      "暂停",
+      "暫停",
+      "Pause"
+    ],
+    [
+      "global_ui_language_0013",
+      "语言",
+      "語言",
+      "Language"
+    ],
+    [
+      "global_ui_audio_0014",
+      "音频",
+      "音頻",
+      "Audio"
+    ],
+    [
+      "global_ui_graphics_0015",
+      "画面",
+      "畫面",
+      "Graphics"
+    ],
+    [
+      "global_ui_restore_default_0016",
+      "恢复默认",
+      "恢復預設",
+      "Restore Defaults"
+    ],
+    [
+      "global_ui_save_success_0017",
+      "存档成功",
+      "存檔成功",
+      "Saved"
+    ],
+    [
+      "global_ui_load_failed_0018",
+      "读档失败",
+      "讀檔失敗",
+      "Failed to load save"
+    ],
+    [
+      "global_ui_autosaving_0019",
+      "自动保存中",
+      "自動儲存中",
+      "Autosaving"
+    ],
+    [
+      "global_ui_coming_soon_0020",
+      "敬请期待",
+      "敬請期待",
+      "Coming Soon"
+    ],
+    [
+      "global_ui_yes_0021",
+      "是",
+      "是",
+      "Yes"
+    ],
+    [
+      "global_ui_no_0022",
+      "否",
+      "否",
+      "No"
+    ],
+    [
+      "global_enum_taskType_main_0023",
+      "主线",
+      "主線",
+      "Main"
+    ],
+    [
+      "global_enum_taskType_daily_0024",
+      "日常",
+      "日常",
+      "Daily"
+    ],
+    [
+      "global_enum_taskType_periodic_0025",
+      "周期",
+      "週期",
+      "Periodic"
+    ],
+    [
+      "global_enum_taskType_event_0026",
+      "事件",
+      "事件",
+      "Event"
+    ],
+    [
+      "global_enum_taskType_world_0027",
+      "世界",
+      "世界",
+      "World"
+    ],
+    [
+      "global_enum_worldMapType_sect_0028",
+      "宗门驻地",
+      "宗門駐地",
+      "Sect Seat"
+    ],
+    [
+      "global_enum_worldMapType_city_0029",
+      "凡人国度",
+      "凡人國度",
+      "Mortal Kingdom"
+    ],
+    [
+      "global_enum_worldMapType_market_0030",
+      "坊市",
+      "坊市",
+      "Market"
+    ],
+    [
+      "global_enum_worldMapType_secretRealm_0031",
+      "秘境",
+      "秘境",
+      "Secret Realm"
+    ],
+    [
+      "global_enum_worldMapType_blessedLand_0032",
+      "福地",
+      "福地",
+      "Blessed Land"
+    ],
+    [
+      "global_enum_worldMapType_demonRealm_0033",
+      "魔域",
+      "魔域",
+      "Demon Realm"
+    ],
+    [
+      "global_enum_worldMapType_dangerousLand_0034",
+      "险地",
+      "險地",
+      "Dangerous Land"
+    ],
+    [
+      "global_enum_worldMapType_faction_0035",
+      "势力",
+      "勢力",
+      "Faction"
+    ]
+  ]
+}

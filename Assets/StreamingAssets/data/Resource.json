@@ -1,0 +1,60 @@
+{
+  "id": 3003,
+  "key": "Resource",
+  "names": [
+    "id",
+    "key",
+    "name",
+    "type"
+  ],
+  "types": [
+    "int",
+    "string",
+    "string",
+    "string"
+  ],
+  "data": [
+    [
+      30030001,
+      "lingShi",
+      "3003_Resource_name_30030001",
+      "currency"
+    ],
+    [
+      30030002,
+      "lingZhi",
+      "3003_Resource_name_30030002",
+      "material"
+    ],
+    [
+      30030003,
+      "caoYao",
+      "3003_Resource_name_30030003",
+      "material"
+    ],
+    [
+      30030004,
+      "danYao",
+      "3003_Resource_name_30030004",
+      "consumable"
+    ],
+    [
+      30030005,
+      "faBao",
+      "3003_Resource_name_30030005",
+      "product"
+    ],
+    [
+      30030006,
+      "fuLu",
+      "3003_Resource_name_30030006",
+      "consumable"
+    ],
+    [
+      30030007,
+      "lingShou",
+      "3003_Resource_name_30030007",
+      "product"
+    ]
+  ]
+}

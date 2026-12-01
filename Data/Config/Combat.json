@@ -1,0 +1,48 @@
+{
+  "id": 9001,
+  "key": "Combat",
+  "names": [
+    "id",
+    "element",
+    "counter",
+    "bonus"
+  ],
+  "types": [
+    "int",
+    "string",
+    "string",
+    "float"
+  ],
+  "data": [
+    [
+      90010001,
+      "metal",
+      "wood",
+      1.4
+    ],
+    [
+      90010002,
+      "wood",
+      "earth",
+      1.4
+    ],
+    [
+      90010003,
+      "earth",
+      "water",
+      1.4
+    ],
+    [
+      90010004,
+      "water",
+      "fire",
+      1.4
+    ],
+    [
+      90010005,
+      "fire",
+      "metal",
+      1.4
+    ]
+  ]
+}

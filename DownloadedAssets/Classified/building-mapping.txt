@@ -1,0 +1,23 @@
+# 建筑 key → 模型 映射表
+# 用法：Unity 菜单 ImmortalSect/美术资源/按映射表导入建筑… 选择本文件即可一键导入
+# 格式：key=相对路径（相对本文件所在目录）
+# 模型来源：KayKit Medieval Hexagon（red=红色变体，无后缀=neutral 结构）
+
+daDian=Buildings/building_castle_red/building_castle_red.fbx
+lingQuan=Buildings/building_well_red/building_well_red.fbx
+shanMen=Buildings/wall_straight_gate/wall_straight_gate.fbx
+zhangMenDongFu=Buildings/building_mine_red/building_mine_red.fbx
+lianGongFang=Buildings/building_barracks_red/building_barracks_red.fbx
+cangJingGe=Buildings/building_tower_B_red/building_tower_B_red.fbx
+lingTian=Buildings/building_grain/building_grain.fbx
+yaoPu=Buildings/building_dirt/building_dirt.fbx
+lianQiFang=Buildings/building_blacksmith_red/building_blacksmith_red.fbx
+danFang=Buildings/building_tavern_red/building_tavern_red.fbx
+zhenTai=Buildings/building_stage_A/building_stage_A.fbx
+fuShi=Buildings/building_home_A_red/building_home_A_red.fbx
+shouLan=Buildings/fence_wood_straight/fence_wood_straight.fbx
+kuangDong=Buildings/building_mine_red/building_mine_red.fbx
+huShanDaZhen=Buildings/wall_straight/wall_straight.fbx
+diZiJuSuo=Buildings/building_home_B_red/building_home_B_red.fbx
+cangKu=Buildings/building_market_red/building_market_red.fbx
+yiShiTang=Buildings/building_church_red/building_church_red.fbx

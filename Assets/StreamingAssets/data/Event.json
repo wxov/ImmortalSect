@@ -1,0 +1,66 @@
+{
+  "id": 7001,
+  "key": "Event",
+  "names": [
+    "id",
+    "key",
+    "name",
+    "type",
+    "weight",
+    "condition",
+    "effect",
+    "tipText"
+  ],
+  "types": [
+    "int",
+    "string",
+    "string",
+    "string",
+    "int",
+    "string",
+    "string",
+    "string"
+  ],
+  "data": [
+    [
+      70010001,
+      "qiyu_danfang",
+      "7001_Event_name_70010001",
+      "encounter",
+      10,
+      "realm>=2",
+      "lingShi:50",
+      "7001_Event_tipText_70010001"
+    ],
+    [
+      70010002,
+      "zaijie_yaoshou",
+      "7001_Event_name_70010002",
+      "beastRaid",
+      30,
+      "lingTian>0",
+      "lingZhi:-3",
+      "7001_Event_tipText_70010002"
+    ],
+    [
+      70010003,
+      "fangke_qiudan",
+      "7001_Event_name_70010003",
+      "visitor",
+      20,
+      "danFang>0",
+      "lingShi:30",
+      "7001_Event_tipText_70010003"
+    ],
+    [
+      70010004,
+      "qiyu_jieyuan",
+      "7001_Event_name_70010004",
+      "encounter",
+      5,
+      "jiYuan>=80",
+      "lingShi:100",
+      "7001_Event_tipText_70010004"
+    ]
+  ]
+}

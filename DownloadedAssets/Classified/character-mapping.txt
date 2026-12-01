@@ -1,0 +1,8 @@
+# 角色 key → 模型 映射表
+# 用法：Unity 菜单 ImmortalSect/美术资源/按映射表导入角色… 选择本文件即可一键导入
+# 格式：key=相对路径（相对本文件所在目录）
+# 模型来源：Quaternius（占位，国风仙侠立绘/模型后续再替换）
+
+disciple=Characters/Kimono_Male/Kimono_Male.fbx
+master=Characters/Wizard/Wizard.fbx
+beast=Characters/Cow/Cow.fbx

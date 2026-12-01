@@ -1,0 +1,22 @@
+{
+    "name": "ImmortalSect.HotUpdate",
+    "rootNamespace": "ImmortalSect.HotUpdate",
+    "references": [
+        "GUID:4670aaaf2a70b194a9b0fca196dd556e",
+        "GUID:1847bf10ab7b1a6448fe8facb6a30cee",
+        "GUID:b37c6288d59fcb542a5d263ae6981bd7",
+        "GUID:d2958d11da2c74f49be75c8c687cdb56",
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

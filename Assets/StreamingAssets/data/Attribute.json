@@ -1,0 +1,51 @@
+{
+  "id": 2001,
+  "key": "Attribute",
+  "names": [
+    "id",
+    "key",
+    "name"
+  ],
+  "types": [
+    "int",
+    "string",
+    "string"
+  ],
+  "data": [
+    [
+      20010001,
+      "lingLi",
+      "2001_Attribute_name_20010001"
+    ],
+    [
+      20010002,
+      "lingGen",
+      "2001_Attribute_name_20010002"
+    ],
+    [
+      20010003,
+      "hunLi",
+      "2001_Attribute_name_20010003"
+    ],
+    [
+      20010004,
+      "genGu",
+      "2001_Attribute_name_20010004"
+    ],
+    [
+      20010005,
+      "wuXing",
+      "2001_Attribute_name_20010005"
+    ],
+    [
+      20010006,
+      "tiPo",
+      "2001_Attribute_name_20010006"
+    ],
+    [
+      20010007,
+      "jiYuan",
+      "2001_Attribute_name_20010007"
+    ]
+  ]
+}

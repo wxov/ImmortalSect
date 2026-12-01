@@ -46,7 +46,7 @@ namespace ImmortalSect.Framework.UI
 				return;
 			controller.SetBoot(GetComponent<GameBoot>());
 			_controllers[controller.Path] = controller;
-			if (controller.Resident)
+			if (controller.IsResident)
 				controller.Preload();
 		}
 

@@ -26,6 +26,9 @@ namespace ImmortalSect.Framework.UI
 		/// <summary>常驻面板：注册时预加载；非常驻面板首次打开时懒加载。</summary>
 		protected virtual bool Resident => false;
 
+		/// <summary>宿主判断常驻面板的内部入口（Resident 保持 protected，仅 Framework 内部经此读取）。</summary>
+		internal bool IsResident => Resident;
+
 		internal bool SuppressEvents => _suppressEvents;
 
 		/// <summary>宿主注入 GameBoot（注册时调用一次；属性保持 protected，避免访问级别放宽报 CS0273）。</summary>

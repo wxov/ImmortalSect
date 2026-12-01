@@ -21,7 +21,7 @@ $refs = @()
 Get-ChildItem $unityManaged -Filter '*.dll' | ForEach-Object {
     $refs += "<Reference Include='$($_.BaseName)'><HintPath>$($_.FullName)</HintPath></Reference>"
 }
-foreach ($name in @('UnityEngine.UI', 'Unity.InputSystem', 'Unity.AI.Navigation')) {
+foreach ($name in @('UnityEngine.UI', 'Unity.InputSystem', 'Unity.AI.Navigation', 'Unity.TextMeshPro', 'Unity.Addressables', 'Unity.ResourceManager')) {
     $p = Join-Path $scriptAsm "$name.dll"
     if (Test-Path $p) {
         $refs += "<Reference Include='$name'><HintPath>$p</HintPath></Reference>"
@@ -39,10 +39,12 @@ $csproj = @"
     <NoWarn>CS0649;CS0067;CS0414</NoWarn>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include='$src/Packages/com.leopotam.ecslite/src/**/*.cs' />
     <Compile Include='$src/Assets/Scripts/Core/**/*.cs' />
     <Compile Include='$src/Assets/Scripts/Game/**/*.cs' />
     <Compile Include='$src/Assets/Scripts/Framework/**/*.cs' />
     <Compile Include='$src/Assets/Scripts/Presentation/**/*.cs' />
+    <Compile Include='$src/Assets/Scripts/HotUpdate/**/*.cs' />
     <Compile Include='$src/Assets/Scripts/Main.cs' />
   </ItemGroup>
   <ItemGroup>

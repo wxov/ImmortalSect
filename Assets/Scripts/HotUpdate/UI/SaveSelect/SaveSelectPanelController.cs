@@ -42,7 +42,7 @@ namespace ImmortalSect.Presentation.UI
 			{
 				var child = window.GetChild(i);
 				if (child.name.StartsWith("SaveSlotItem"))
-					Destroy(child.gameObject);
+					UnityEngine.Object.Destroy(child.gameObject);
 			}
 
 			var prefab = ResourceManager.Instance != null
@@ -57,7 +57,7 @@ namespace ImmortalSect.Presentation.UI
 			for (int slot = 1; slot <= SaveSlots.MaxSlots; slot++)
 			{
 				var info = SaveSlots.Read(Boot.SaveDirectory, slot);
-				var card = (RectTransform)Instantiate(prefab, window).transform;
+				var card = (RectTransform)UnityEngine.Object.Instantiate(prefab, window).transform;
 				// 与生成器 PlaceCard 一致：TopLeft 锚点 + (50, 116 + i*150)
 				card.anchorMin = card.anchorMax = card.pivot = new Vector2(0f, 1f);
 				card.anchoredPosition = new Vector2(50f, -(116f + (slot - 1) * 150f));
